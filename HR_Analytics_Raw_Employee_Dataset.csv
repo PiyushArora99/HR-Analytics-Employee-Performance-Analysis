@@ -1,0 +1,606 @@
+Employee_ID,Employee_Name,Gender,Age,Department,Job_Role,Joining_Date,Experience_Years,Salary,Performance_Rating,Attendance_Percentage,Training_Hours,Promotion_Count,Satisfaction_Score,Attrition_Status
+EMP0001,Rohan Gupta 1,Other,22,Operations,Operations Executive,2024-04-25,2.2,45808,3,92.3,47,0,4.0,No
+EMP0002,Aditi Roy 2,Male,22,Marketing,Marketing Executive,2017-01-18,9.2,66546,3,100.0,1,2,4.0,No
+EMP0003,Aditya Das 3,Male,38,Marketing,Content Specialist,2025-01-28,3.8,46856,4,91.8,10,0,3.0,Yes
+EMP0004,Rahul Jain 4,Male,27,IT,IT Support,2020-01-10,8.8,88781,4,96.8,51,2,4.0,No
+EMP0005,Neha Joshi 5,Male,44,Sales,Account Manager,2022-06-22,3.7,46785,2,95.7,42,0,4.0,No
+EMP0006,Rohan Gupta 6,Other,50,Marketing,SEO Analyst,2023-02-16,5.6,49746,3,90.7,22,1,4.0,No
+EMP0007,Priya Verma 7,Male,55,Operations,Operations Executive,2024-03-05,2.2,44111,3,83.4,17,0,4.0,No
+EMP0008,Karan Bhatia 8,Male,41,Customer Support,Support Associate,2020-07-01,6.0,35685,3,90.2,60,1,3.0,No
+EMP0009,Neha Joshi 9,Male,36,Finance,Accountant,2024-05-09,3.3,44228,3,94.6,37,0,5.0,No
+EMP0010,Rohan Gupta 10,Female,26,Sales,Account Manager,2024-06-22,1.1,37048,2,85.9,40,0,4.0,No
+EMP0011,Simran Kaur 11,Female,50,Marketing,Content Specialist,2021-12-07,4.5,60538,4,91.9,60,1,4.0,Yes
+EMP0012,Ishaan Sethi 12,Male,42,Customer Support,Team Lead,2017-04-01,9.3,53614,2,85.9,0,1,5.0,No
+EMP0013,Ishaan Sethi 13,Male,40,Customer Support,Team Lead,2025-06-09,2.5,33310,4,93.6,9,0,4.0,No
+EMP0014,Dev Patel 14,Male,52,Sales,Account Manager,2016-03-20,9.6,56505,3,94.9,53,1,3.0,No
+EMP0015,Ishaan Sethi 15,Other,25,IT,IT Support,2024-07-12,3.0,53878,2,91.5,42,0,5.0,No
+EMP0016,Karan Bhatia 16,Other,55,Marketing,Marketing Executive,2024-06-20,3.9,44526,3,100.0,19,0,5.0,No
+EMP0017,Priya Verma 17,Male,36,Marketing,Marketing Executive,2018-07-09,7.2,56905,1,87.7,35,1,4.0,Yes
+EMP0018,Dev Patel 18,Other,42,IT,Software Developer,2016-10-17,10.7,86449,3,86.9,31,2,4.0,No
+EMP0019,Priya Verma 19,Other,51,Marketing,Marketing Executive,2025-01-20,2.0,45466,2,83.2,42,0,3.0,No
+EMP0020,Karan Bhatia 20,Male,27,Operations,Team Lead,2016-09-05,10.3,53904,3,94.0,55,3,3.0,No
+EMP0021,Aarav Sharma 21,Male,38,Marketing,Marketing Executive,2021-03-09,5.2,57184,5,93.9,28,1,2.0,No
+EMP0022,Rahul Jain 22,Female,31,Customer Support,Support Associate,2020-07-22,6.8,46375,3,91.5,25,2,2.0,Yes
+EMP0023,Priya Verma 23,Other,39,Customer Support,Support Specialist,2020-09-28,7.5,40765,4,89.4,50,1,2.0,No
+EMP0024,Isha Kapoor 24,Male,24,Operations,Team Lead,2024-05-21,2.3,39682,2,98.3,30,0,2.0,No
+EMP0025,Dev Patel 25,Other,36,Sales,Sales Executive,2020-07-11,5.4,57035,5,84.2,15,1,4.0,No
+EMP0026,Karan Bhatia 26,Female,37,Sales,Account Manager,2018-04-16,9.8,67891,3,91.1,16,1,2.0,No
+EMP0027,Kabir Mehta 27,Female,21,Customer Support,Support Associate,2021-02-20,6.8,43344,4,96.1,6,2,4.0,No
+EMP0028,Ishaan Sethi 28,Male,44,IT,Data Analyst,2019-03-13,6.9,78900,4,97.7,45,1,4.0,No
+EMP0029,Kabir Mehta 29,Female,40,Operations,Team Lead,2023-06-10,2.4,37410,4,91.5,16,0,5.0,No
+EMP0030,Priya Verma 30,Male,34,Finance,Finance Executive,2024-01-18,2.7,53373,4,97.9,54,0,3.0,No
+EMP0031,Aditi Roy 31,Other,38,Operations,Process Analyst,2016-06-29,8.9,56058,4,92.1,40,1,2.0,No
+EMP0032,Kabir Mehta 32,Male,25,IT,Software Developer,2025-11-26,2.3,47394,2,87.0,2,0,4.0,No
+EMP0033,Aditi Roy 33,Other,23,Finance,Financial Analyst,2020-01-05,6.2,65935,3,99.8,6,1,4.0,No
+EMP0034,Aditya Das 34,Female,36,Operations,Operations Executive,2025-09-11,0.4,37520,4,98.0,11,0,1.0,No
+EMP0035,Karan Bhatia 35,Female,36,Customer Support,Team Lead,2018-12-28,7.1,49702,4,89.8,24,2,4.0,No
+EMP0036,Ishaan Sethi 36,Female,35,Finance,Accountant,2016-04-06,11.8,76362,3,100.0,17,3,5.0,No
+EMP0037,Sana Khan 37,Other,42,Operations,Team Lead,2016-04-23,9.6,60761,5,100.0,11,1,1.0,No
+EMP0038,Aarav Sharma 38,Other,48,Customer Support,Support Specialist,2022-10-19,6.6,32353,2,97.1,57,1,3.0,No
+EMP0039,Ananya Singh 39,Other,33,Customer Support,Team Lead,2020-01-31,7.1,48220,5,91.5,58,1,4.0,No
+EMP0040,Rahul Jain 40,Other,40,Finance,Finance Executive,2023-06-24,3.6,53726,3,83.1,18,0,3.0,No
+EMP0041,Tara Menon 41,Other,57,Operations,Operations Executive,2019-05-17,7.7,54786,4,94.8,19,1,3.0,No
+EMP0042,Tara Menon 42,Female,49,Finance,Financial Analyst,2020-12-16,7.2,73704,3,90.4,50,1,4.0,No
+EMP0043,Rohan Gupta 43,Female,40,IT,Data Analyst,2018-07-09,10.1,69682,2,90.5,2,2,5.0,No
+EMP0044,Ananya Singh 44,Female,57,Marketing,Content Specialist,2018-03-07,10.1,70676,3,94.6,25,2,2.0,No
+EMP0045,Ishaan Sethi 45,Other,54,HR,HR Executive,2021-03-17,4.4,43567,3,95.6,54,1,3.0,No
+EMP0046,Diya Iyer 46,Female,49,Sales,Account Manager,2022-11-14,5.8,56216,5,97.8,27,0,5.0,No
+EMP0047,Neha Joshi 47,Female,38,Finance,Accountant,2024-08-02,3.9,48189,3,91.4,15,0,3.0,No
+EMP0048,Aditi Roy 48,Female,55,Finance,Financial Analyst,2016-11-26,9.1,63644,3,85.7,44,2,4.0,Yes
+EMP0049,Rahul Jain 49,Female,47,Sales,Account Manager,2016-09-12,9.5,66935,3,94.3,57,3,4.0,No
+EMP0050,Tara Menon 50,Male,40,IT,QA Engineer,2024-06-13,2.5,58297,5,91.8,53,0,4.0,No
+EMP0051,Kabir Mehta 51,Other,38,Marketing,Marketing Executive,2020-11-20,6.5,45314,3,90.9,42,1,4.0,No
+EMP0052,Priya Verma 52,Female,46,Sales,Sales Executive,2022-08-21,5.0,50970,1,89.0,41,0,2.0,No
+EMP0053,Vivaan Rao 53,Male,34,Marketing,SEO Analyst,2021-02-05,5.6,51867,4,95.0,24,1,4.0,No
+EMP0054,Aarav Sharma 54,Male,55,Marketing,Marketing Executive,2016-08-01,12.8,84241,3,93.9,41,4,4.0,No
+EMP0055,Sana Khan 55,Male,30,HR,HR Executive,2018-09-04,7.2,55668,4,92.6,36,1,3.0,No
+EMP0056,Rahul Jain 56,Female,28,Sales,Business Development Executive,2024-09-20,4.0,36839,5,92.9,6,1,5.0,No
+EMP0057,Ananya Singh 57,Other,25,Operations,Operations Executive,2022-08-22,5.5,51151,4,100.0,6,1,4.0,No
+EMP0058,Diya Iyer 58,Male,43,Customer Support,Support Associate,2021-12-22,5.2,41961,3,94.5,32,1,1.0,No
+EMP0059,Diya Iyer 59,Female,50,Marketing,SEO Analyst,2023-12-07,2.1,44006,3,87.2,33,0,4.0,No
+EMP0060,Karan Bhatia 60,Other,58,Marketing,Content Specialist,2019-01-04,7.7,-66272,3,96.8,59,2,3.0,No
+EMP0061,Aditya Das 61,Female,45,Sales,Business Development Executive,2019-10-09,5.8,61337,4,88.5,11,0,3.0,No
+EMP0062,Neha Joshi 62,Other,38,Sales,Business Development Executive,2022-03-26,3.2,59352,5,86.0,5,0,4.0,No
+EMP0063,Dev Patel 63,Female,52,Marketing,Content Specialist,2021-01-09,7.6,62119,2,100.0,14,1,4.0,No
+EMP0064,Vivaan Rao 64,Male,54,Marketing,Content Specialist,2019-11-09,7.3,50296,4,90.2,21,1,4.0,No
+EMP0065,Vivaan Rao 65,Other,41,IT,Data Analyst,2017-05-04,11.0,80432,5,90.5,44,2,3.0,No
+EMP0066,Simran Kaur 66,Male,59,Sales,Business Development Executive,2019-03-05,10.2,55056,4,93.3,18,2,3.0,No
+EMP0067,Meera Nair 67,Female,24,Finance,Accountant,2022-03-16,4.4,46586,5,95.4,40,0,2.0,Yes
+EMP0068,Diya Iyer 68,Male,42,Marketing,SEO Analyst,2018-01-25,11.2,60545,3,100.0,55,1,2.0,Yes
+EMP0069,Aditi Roy 69,Other,24,Sales,Business Development Executive,2017-09-13,8.3,55969,4,91.4,19,2,5.0,No
+EMP0070,Meera Nair 70,Other,35,Sales,Business Development Executive,2024-09-12,2.8,54003,3,86.8,28,0,5.0,No
+EMP0071,Rohan Gupta 71,Male,27,Sales,Sales Executive,2024-07-21,1.7,46928,3,99.5,42,0,2.0,Yes
+EMP0072,Karan Bhatia 72,Male,49,IT,IT Support,2023-09-24,4.1,47203,3,93.9,14,0,4.0,No
+EMP0073,Kabir Mehta 73,Female,37,Operations,Operations Executive,2024-10-31,3.7,47980,4,96.9,51,0,3.0,No
+EMP0074,Meera Nair 74,Other,25,Customer Support,Support Associate,2016-09-01,9.4,46820,3,86.4,47,1,3.0,No
+EMP0075,Aarav Sharma 75,Male,53,Marketing,SEO Analyst,2022-01-20,5.3,55914,2,94.5,2,0,4.0,No
+EMP0076,Isha Kapoor 76,Female,57,HR,HR Analyst,2022-08-01,6.6,54123,5,94.7,43,1,4.0,No
+EMP0077,Aditi Roy 77,Female,49,Sales,Business Development Executive,2019-02-13,7.0,53481,4,94.2,40,1,5.0,No
+EMP0078,Simran Kaur 78,Male,27,Finance,Finance Executive,2025-08-14,0.4,47321,3,89.4,31,0,4.0,No
+EMP0079,Aditi Roy 79,Male,41,Marketing,Marketing Executive,2018-10-30,7.9,71847,5,95.4,25,2,4.0,No
+EMP0080,Meera Nair 80,Female,44,HR,HR Analyst,2022-12-25,5.5,42030,4,,48,1,3.0,No
+EMP0081,Aditi Roy 81,Male,28,Operations,Process Analyst,2016-04-28,13.0,63008,4,96.9,15,3,3.0,Yes
+EMP0082,Diya Iyer 82,Female,50,HR,HR Executive,2017-04-26,10.7,70257,2,88.9,59,2,3.0,No
+EMP0083,Aditi Roy 83,Female,56,HR,Recruiter,2017-08-15,9.3,65492,5,95.1,32,2,5.0,No
+EMP0084,Diya Iyer 84,Female,38,Customer Support,Team Lead,2025-03-14,0.2,34939,4,100.0,53,0,5.0,No
+EMP0085,Aditi Roy 85,Male,55,Finance,Finance Executive,2020-03-25,7.0,59556,3,89.2,12,1,4.0,No
+EMP0086,Ishaan Sethi 86,Other,51,Finance,Finance Executive,2023-11-28,5.2,49955,3,88.9,42,1,3.0,Yes
+EMP0087,Kabir Mehta 87,Male,49,Finance,Accountant,2017-02-12,10.4,69389,3,94.7,46,2,3.0,No
+EMP0088,Rahul Jain 88,Female,42,Marketing,SEO Analyst,2022-12-27,5.2,53942,4,97.1,54,1,4.0,No
+EMP0089,Aditi Roy 89,Male,52,Operations,Team Lead,2025-10-13,1.8,41586,4,100.0,15,0,5.0,No
+EMP0090,Sana Khan 90,Female,27,Customer Support,Team Lead,2020-12-22,5.1,41320,3,100.0,1,1,3.0,Yes
+EMP0091,Rahul Jain 91,Other,36,Marketing,Marketing Executive,2021-12-15,5.1,56142,4,88.7,11,1,3.0,No
+EMP0092,Karan Bhatia 92,Female,52,Operations,Operations Executive,2022-07-16,3.5,38617,3,95.4,16,0,3.0,Yes
+EMP0093,Vivaan Rao 93,Female,31,Operations,Team Lead,2016-10-29,10.4,61511,3,96.6,37,2,4.0,No
+EMP0094,Meera Nair 94,Male,33,Customer Support,Support Specialist,2020-04-24,8.5,53805,2,92.6,24,1,4.0,No
+EMP0095,Meera Nair 95,Male,46,Customer Support,Team Lead,2019-01-29,6.4,41427,4,85.4,49,2,5.0,No
+EMP0096,Priya Verma 96,Female,35,Sales,Account Manager,2023-02-20,3.0,45204,3,97.3,48,0,4.0,No
+EMP0097,Arjun Malhotra 97,Male,23,Customer Support,Support Specialist,2022-07-01,4.4,42156,2,86.8,58,0,3.0,No
+EMP0098,Meera Nair 98,Other,44,Customer Support,Team Lead,2021-12-14,5.5,44685,3,94.9,10,1,5.0,No
+EMP0099,Sana Khan 99,Male,28,Customer Support,Support Specialist,2021-04-02,8.0,45227,2,93.8,14,1,5.0,No
+EMP0100,Sana Khan 100,Male,21,Customer Support,Support Specialist,2018-12-19,8.6,51814,3,87.3,43,1,4.0,No
+EMP0101,Karan Bhatia 101,Other,51,Operations,Operations Executive,2016-04-12,11.6,68382,5,95.8,20,2,4.0,No
+EMP0102,Simran Kaur 102,Male,47,Finance,Finance Executive,2017-04-22,8.7,74327,5,98.3,19,1,2.0,No
+EMP0103,Aditi Roy 103,Other,44,Marketing,SEO Analyst,2023-07-09,5.7,43578,4,88.3,34,0,4.0,No
+EMP0104,Ananya Singh 104,Other,47,IT,IT Support,2019-02-19,6.4,72820,3,95.6,28,1,5.0,No
+EMP0105,Tara Menon 105,Male,43,Finance,Finance Executive,2016-09-05,10.3,73829,3,100.0,7,1,2.0,Yes
+EMP0106,Neha Joshi 106,Female,36,IT,QA Engineer,2017-05-30,11.2,85343,3,98.7,53,2,4.0,No
+EMP0107,Aarav Sharma 107,Male,59,Customer Support,Support Associate,2016-01-12,10.5,61401,5,96.3,8,2,4.0,Yes
+EMP0108,Rohan Gupta 108,Female,36,IT,QA Engineer,2022-08-08,4.1,59299,3,96.8,3,1,4.0,No
+EMP0109,Ishaan Sethi 109,Female,53,Marketing,SEO Analyst,2022-08-28,3.2,41574,3,91.8,60,1,4.0,No
+EMP0110,Rohan Gupta 110,Male,22,Marketing,Content Specialist,2016-09-06,12.7,67342,4,93.4,27,4,3.0,No
+EMP0111,Meera Nair 111,Female,30,Finance,Finance Executive,2016-09-26,9.2,85332,4,83.7,37,1,3.0,No
+EMP0112,Aditi Roy 112,Female,48,Sales,Business Development Executive,2017-02-10,11.5,74814,2,84.9,41,2,3.0,No
+EMP0113,Diya Iyer 113,Male,46,Customer Support,Support Specialist,2020-08-30,7.7,46701,3,98.4,20,1,3.0,Yes
+EMP0114,Simran Kaur 114,Other,26,IT,Software Developer,2020-11-03,5.0,65101,4,87.6,51,1,4.0,No
+EMP0115,Meera Nair 115,Other,28,Finance,Finance Executive,2020-08-09,6.2,53834,4,96.4,48,1,5.0,No
+EMP0116,Simran Kaur 116,Female,27,Finance,Financial Analyst,2022-06-25,5.0,50715,2,94.1,30,1,4.0,No
+EMP0117,Vivaan Rao 117,Male,57,IT,QA Engineer,2018-07-15,10.1,77676,4,89.7,49,3,4.0,No
+EMP0118,Aarav Sharma 118,Male,40,HR,Recruiter,2019-10-23,7.0,67392,3,96.2,9,1,2.0,No
+EMP0119,Dev Patel 119,Other,34,Operations,Team Lead,2020-03-20,6.9,40762,3,93.9,23,1,4.0,No
+EMP0120,Tara Menon 120,Female,30,IT,Software Developer,2017-10-06,10.7,72555,2,97.3,5,2,3.0,No
+EMP0121,Ishaan Sethi 121,Other,34,Marketing,SEO Analyst,2024-06-19,3.0,40936,3,92.4,7,0,4.0,No
+EMP0122,Vivaan Rao 122,Female,35,Finance,Accountant,2020-06-06,8.9,70249,2,97.3,13,1,5.0,No
+EMP0123,Sana Khan 123,Male,21,Finance,Accountant,2021-07-30,6.8,51493,3,91.3,24,1,3.0,No
+EMP0124,Aditi Roy 124,Female,23,Marketing,Content Specialist,2020-11-21,4.6,47165,5,89.7,55,0,4.0,No
+EMP0125,Neha Joshi 125,Female,22,IT,IT Support,2019-08-23,6.5,84774,5,95.0,29,1,2.0,No
+EMP0126,Ishaan Sethi 126,Other,54,Sales,Account Manager,2016-11-18,10.1,56944,3,97.6,21,2,3.0,Yes
+EMP0127,Arjun Malhotra 127,Male,43,IT,Data Analyst,2019-12-09,8.4,92863,4,98.2,52,2,3.0,Yes
+EMP0128,Tara Menon 128,Female,25,Sales,Sales Executive,2017-12-26,11.2,57787,4,90.6,29,1,4.0,No
+EMP0129,Sana Khan 129,Other,41,Customer Support,Team Lead,2017-09-10,9.5,60591,3,89.5,40,1,4.0,No
+EMP0130,Rohan Gupta 130,Other,50,IT,QA Engineer,2021-01-25,4.5,67404,3,96.9,18,1,4.0,No
+EMP0131,Arjun Malhotra 131,Female,45,Sales,Business Development Executive,2021-03-10,6.5,50409,5,92.7,47,2,3.0,No
+EMP0132,Isha Kapoor 132,Male,53,Sales,Account Manager,2017-09-09,11.6,46079,3,87.9,51,2,5.0,No
+EMP0133,Aditya Das 133,Other,49,HR,HR Analyst,2020-12-04,6.6,50863,4,86.8,23,1,5.0,No
+EMP0134,Tara Menon 134,Male,42,Sales,Sales Executive,2016-09-26,10.0,78047,4,85.8,24,2,3.0,No
+EMP0135,Rohan Gupta 135,Female,58,Finance,Accountant,2023-06-11,2.5,46764,3,93.7,41,0,2.0,No
+EMP0136,Sana Khan 136,Male,42,Sales,Account Manager,2025-02-12,0.8,53636,4,85.8,60,0,4.0,No
+EMP0137,Meera Nair 137,Male,32,Finance,Financial Analyst,2018-05-27,8.4,74212,4,93.1,12,2,5.0,No
+EMP0138,Isha Kapoor 138,Other,54,Sales,Business Development Executive,2016-06-03,11.6,62756,4,95.3,39,2,4.0,No
+EMP0139,Karan Bhatia 139,Male,31,Customer Support,Team Lead,2024-02-01,3.1,38824,3,90.0,43,0,5.0,No
+EMP0140,Karan Bhatia 140,Female,40,Sales,Sales Executive,2025-01-25,3.5,50265,5,91.1,12,0,4.0,No
+EMP0141,Vivaan Rao 141,Male,45,Customer Support,Support Specialist,2021-08-21,5.9,45362,5,96.3,52,1,4.0,No
+EMP0142,Vivaan Rao 142,Female,44,Operations,Process Analyst,2022-03-21,6.9,64812,4,86.8,33,2,3.0,No
+EMP0143,Rahul Jain 143,Other,48,Sales,Sales Executive,2017-01-10,12.2,87241,3,83.2,28,2,5.0,No
+EMP0144,Kabir Mehta 144,Male,45,Finance,Accountant,2016-11-30,10.0,67797,1,95.9,59,3,4.0,No
+EMP0145,Aarav Sharma 145,Female,51,IT,QA Engineer,2023-10-22,4.9,66880,4,89.9,30,0,4.0,No
+EMP0146,Neha Joshi 146,Female,56,HR,HR Executive,2024-02-26,3.7,43901,3,90.5,49,0,3.0,Yes
+EMP0147,Kabir Mehta 147,Female,50,Operations,Team Lead,2016-09-14,9.2,56074,5,97.2,38,3,4.0,No
+EMP0148,Ishaan Sethi 148,Other,43,Marketing,Marketing Executive,2018-09-12,9.0,64006,3,89.5,42,3,4.0,No
+EMP0149,Aarav Sharma 149,Female,56,Sales,Business Development Executive,2016-03-24,10.8,74639,3,94.5,40,1,5.0,No
+EMP0150,Aditya Das 150,Other,43,Customer Support,Support Associate,2018-09-14,9.6,58389,4,96.1,49,1,2.0,No
+EMP0151,Priya Verma 151,Female,50,HR,HR Analyst,2023-10-19,3.5,39378,3,90.2,8,1,4.0,No
+EMP0152,Vivaan Rao 152,Male,33,HR,HR Executive,2025-12-07,0.0,40842,5,96.1,32,0,5.0,No
+EMP0153,Aditi Roy 153,Female,33,Customer Support,Team Lead,2019-03-17,7.6,48887,4,93.6,55,1,3.0,No
+EMP0154,Rohan Gupta 154,Other,45,Operations,Process Analyst,2019-10-20,9.5,69259,3,90.0,31,1,5.0,No
+EMP0155,Meera Nair 155,Female,48,Marketing,Marketing Executive,2022-10-03,6.6,59340,3,92.0,18,1,2.0,No
+EMP0156,Priya Verma 156,Male,48,Marketing,Content Specialist,2017-11-13,10.3,63221,3,98.5,2,2,4.0,No
+EMP0157,Karan Bhatia 157,Male,46,Operations,Team Lead,2020-01-28,7.4,60997,4,97.1,10,2,2.0,No
+EMP0158,Sana Khan 158,Female,36,HR,HR Executive,2024-09-23,3.3,52709,3,93.1,60,1,4.0,No
+EMP0159,Isha Kapoor 159,Female,57,Marketing,Marketing Executive,2017-07-17,10.0,68787,3,91.4,41,2,3.0,Yes
+EMP0160,Diya Iyer 160,Male,56,Sales,Account Manager,2017-04-27,9.1,66142,3,92.3,28,2,5.0,No
+EMP0161,Simran Kaur 161,Other,25,IT,Data Analyst,2021-01-25,5.0,65407,4,96.0,5,1,4.0,No
+EMP0162,Arjun Malhotra 162,Male,31,Finance,Financial Analyst,2023-12-25,4.3,48269,4,100.0,11,0,,Yes
+EMP0163,Meera Nair 163,Female,22,HR,Recruiter,2020-01-18,7.6,48481,3,86.9,51,1,4.0,Yes
+EMP0164,Rohan Gupta 164,Female,51,Operations,Team Lead,2021-11-23,5.2,57713,3,97.0,36,1,2.0,No
+EMP0165,Ishaan Sethi 165,Male,54,Marketing,Content Specialist,2019-11-12,6.1,58631,4,96.1,35,1,4.0,No
+EMP0166,Meera Nair 166,Male,54,Customer Support,Support Associate,2017-09-18,8.9,52183,3,88.5,59,2,3.0,No
+EMP0167,Dev Patel 167,Male,56,Finance,Accountant,2019-01-29,6.8,61600,3,89.6,34,2,3.0,Yes
+EMP0168,Dev Patel 168,Female,59,HR,HR Analyst,2019-10-14,9.0,64818,4,92.3,52,3,2.0,No
+EMP0169,Neha Joshi 169,Other,57,Operations,Operations Executive,2020-09-02,7.2,49502,1,,56,1,4.0,No
+EMP0170,Kabir Mehta 170,Female,50,Marketing,SEO Analyst,2016-10-25,11.4,70398,2,90.2,26,1,3.0,No
+EMP0171,Ananya Singh 171,Female,41,Customer Support,Team Lead,2024-03-26,5.1,38310,3,94.2,25,1,,No
+EMP0172,Aditi Roy 172,Male,28,HR,Recruiter,2018-12-31,8.2,58087,2,90.5,3,1,5.0,No
+EMP0173,Meera Nair 173,Female,41,Customer Support,Support Associate,2022-06-24,5.8,41956,3,94.2,10,0,5.0,No
+EMP0174,Tara Menon 174,Other,46,IT,Software Developer,2021-09-01,5.6,52445,3,86.0,37,1,1.0,No
+EMP0175,Sana Khan 175,Male,39,Operations,Process Analyst,2022-01-07,3.4,40715,2,91.9,8,0,4.0,No
+EMP0176,Vivaan Rao 176,Other,57,Marketing,Marketing Executive,2022-04-20,3.9,50932,4,100.0,4,0,3.0,No
+EMP0177,Kabir Mehta 177,Male,28,Operations,Team Lead,2017-06-11,11.9,72462,3,92.2,50,2,4.0,No
+EMP0178,Kabir Mehta 178,Other,46,Sales,Business Development Executive,2021-08-10,4.0,50859,1,88.0,45,0,4.0,No
+EMP0179,Ishaan Sethi 179,Other,41,Sales,Sales Executive,2022-11-16,3.8,50363,3,91.6,39,0,4.0,No
+EMP0180,Aarav Sharma 180,Other,57,Marketing,Content Specialist,2019-05-12,8.0,61265,1,88.9,21,2,5.0,No
+EMP0181,Rahul Jain 181,Male,58,Marketing,SEO Analyst,2022-06-23,3.9,52395,2,100.0,30,0,4.0,No
+EMP0182,Aditi Roy 182,Other,36,Customer Support,Team Lead,2016-05-09,11.4,57912,4,95.0,12,3,3.0,No
+EMP0183,Simran Kaur 183,Female,53,HR,Recruiter,2024-09-09,3.2,48472,3,91.0,54,1,4.0,No
+EMP0184,Vivaan Rao 184,Other,54,Operations,Process Analyst,2020-03-23,6.4,54492,3,93.1,58,1,,No
+EMP0185,Diya Iyer 185,Female,36,Marketing,Marketing Executive,2019-02-16,8.5,60935,3,89.1,19,1,4.0,No
+EMP0186,Sana Khan 186,Male,56,Marketing,SEO Analyst,2024-12-01,3.4,47672,3,95.5,36,0,5.0,No
+EMP0187,Simran Kaur 187,Female,39,Finance,Accountant,2024-01-04,1.7,59743,5,97.8,41,0,4.0,No
+EMP0188,Neha Joshi 188,Other,38,Sales,Business Development Executive,2017-07-16,8.3,77640,4,89.2,15,2,2.0,No
+EMP0189,Isha Kapoor 189,Female,27,HR,HR Executive,2020-08-19,6.1,56902,3,93.9,43,1,1.0,No
+EMP0190,Rohan Gupta 190,Other,51,Operations,Process Analyst,2023-04-18,2.9,58834,5,89.0,20,0,4.0,No
+EMP0191,Priya Verma 191,Female,55,Sales,Sales Executive,2024-04-13,4.0,44802,5,90.0,58,1,3.0,No
+EMP0192,Ananya Singh 192,Female,32,Customer Support,Support Specialist,2024-05-25,4.9,30780,5,90.4,56,1,1.0,No
+EMP0193,Aditya Das 193,Male,55,Finance,Financial Analyst,2021-11-17,5.5,51737,5,93.8,54,0,3.0,No
+EMP0194,Isha Kapoor 194,Other,37,Operations,Process Analyst,2024-01-22,2.1,44526,4,100.0,50,0,4.0,No
+EMP0195,Aditya Das 195,Male,46,Customer Support,Team Lead,2025-04-10,1.9,39882,3,90.1,25,0,3.0,Yes
+EMP0196,Vivaan Rao 196,Other,45,IT,QA Engineer,2018-08-22,8.6,65090,3,95.5,21,1,4.0,No
+EMP0197,Meera Nair 197,Other,36,Finance,Finance Executive,2016-09-11,11.4,62043,3,100.0,10,1,4.0,No
+EMP0198,Sana Khan 198,Female,44,IT,QA Engineer,2022-11-22,3.4,71539,5,90.7,30,0,3.0,No
+EMP0199,Rohan Gupta 199,Other,51,Operations,Team Lead,2024-06-29,3.1,33340,4,99.8,13,0,4.0,No
+EMP0200,Aditya Das 200,Other,44,Marketing,Content Specialist,2016-11-15,12.2,68695,2,99.2,53,3,4.0,No
+EMP0201,Ishaan Sethi 201,Female,34,Marketing,Marketing Executive,2024-01-15,3.7,-37057,2,90.0,32,0,4.0,No
+EMP0202,Arjun Malhotra 202,Other,24,Marketing,Content Specialist,2022-04-07,5.0,51536,4,93.2,46,1,3.0,No
+EMP0203,Meera Nair 203,Female,48,IT,Software Developer,2019-11-12,8.4,68787,4,96.1,3,2,5.0,No
+EMP0204,Simran Kaur 204,Male,47,HR,HR Executive,2020-03-13,9.2,52081,3,92.3,55,1,3.0,No
+EMP0205,Meera Nair 205,Female,28,Operations,Process Analyst,2018-01-01,11.4,66301,3,95.6,8,2,4.0,No
+EMP0206,Ananya Singh 206,Male,55,Operations,Team Lead,2020-10-03,6.8,58739,4,87.4,15,1,3.0,No
+EMP0207,Priya Verma 207,Female,47,Customer Support,Team Lead,2022-11-23,5.6,35715,5,99.4,1,1,3.0,Yes
+EMP0208,Kabir Mehta 208,Other,24,Sales,Business Development Executive,2018-09-29,9.6,67452,3,89.3,14,2,4.0,No
+EMP0209,Ishaan Sethi 209,Male,57,Finance,Accountant,2019-07-30,8.2,76785,4,93.6,52,1,3.0,No
+EMP0210,Diya Iyer 210,Male,38,Marketing,SEO Analyst,2016-09-06,11.0,74778,4,93.3,47,2,4.0,No
+EMP0211,Simran Kaur 211,Female,45,Finance,Finance Executive,2024-10-23,2.7,67071,4,100.0,26,0,3.0,No
+EMP0212,Simran Kaur 212,Other,40,HR,HR Executive,2025-08-13,2.6,40886,4,97.9,58,0,,No
+EMP0213,Arjun Malhotra 213,Male,36,HR,Recruiter,2018-11-10,7.4,58682,4,99.8,59,1,4.0,Yes
+EMP0214,Aditya Das 214,Female,59,Finance,Financial Analyst,2022-10-05,2.8,43357,2,96.4,51,0,3.0,No
+EMP0215,Rahul Jain 215,Male,33,IT,Data Analyst,2024-04-25,1.6,65906,5,84.2,30,0,4.0,No
+EMP0216,Karan Bhatia 216,Male,39,Sales,Account Manager,2020-04-08,7.0,49767,4,82.8,19,1,3.0,No
+EMP0217,Neha Joshi 217,Other,51,Customer Support,Team Lead,2024-07-16,4.2,39045,5,96.6,23,0,3.0,No
+EMP0218,Rahul Jain 218,Other,37,HR,HR Executive,2022-03-16,7.0,63235,4,93.4,26,1,2.0,No
+EMP0219,Diya Iyer 219,Female,52,Customer Support,Support Associate,2022-03-05,5.9,53544,4,86.1,16,0,5.0,No
+EMP0220,Rohan Gupta 220,Other,43,HR,HR Analyst,2017-11-24,8.1,45212,4,92.7,11,2,4.0,No
+EMP0221,Sana Khan 221,Male,47,IT,Software Developer,2017-07-17,11.2,83594,3,92.8,45,2,1.0,No
+EMP0222,Vivaan Rao 222,Other,51,Sales,Business Development Executive,2023-05-24,4.0,35742,1,92.6,35,0,1.0,No
+EMP0223,Kabir Mehta 223,Male,53,Finance,Accountant,2025-02-12,3.1,41418,3,96.3,60,0,2.0,Yes
+EMP0224,Dev Patel 224,Male,54,HR,HR Analyst,2018-10-30,9.8,62875,3,88.3,25,3,3.0,No
+EMP0225,Simran Kaur 225,Female,40,Operations,Operations Executive,2023-09-02,5.1,46327,2,87.7,54,1,2.0,No
+EMP0226,Ananya Singh 226,Other,31,IT,Software Developer,2016-12-04,10.5,77663,3,97.8,50,2,4.0,No
+EMP0227,Vivaan Rao 227,Other,34,IT,Data Analyst,2025-09-25,2.5,49023,4,95.5,17,0,5.0,No
+EMP0228,Rahul Jain 228,Male,23,Sales,Business Development Executive,2018-01-04,11.1,64836,3,89.0,13,2,4.0,No
+EMP0229,Rohan Gupta 229,Other,57,Finance,Accountant,2018-09-11,9.0,65652,4,87.8,43,1,3.0,No
+EMP0230,Vivaan Rao 230,Female,24,Operations,Process Analyst,2017-02-04,10.1,58562,4,87.0,21,1,5.0,No
+EMP0231,Neha Joshi 231,Other,43,Marketing,Marketing Executive,2022-03-15,7.0,70292,3,93.2,43,1,2.0,No
+EMP0232,Aarav Sharma 232,Female,38,IT,Software Developer,2017-09-23,9.2,68450,4,94.1,9,1,3.0,Yes
+EMP0233,Simran Kaur 233,Male,38,Marketing,SEO Analyst,2017-02-22,8.8,60211,3,91.9,28,1,2.0,Yes
+EMP0234,Neha Joshi 234,Other,41,Sales,Business Development Executive,2025-09-07,1.3,48782,3,96.8,24,0,4.0,No
+EMP0235,Aditi Roy 235,Female,45,Sales,Sales Executive,2017-11-25,8.1,57334,3,90.1,31,2,2.0,No
+EMP0236,Aarav Sharma 236,Female,44,Marketing,Marketing Executive,2018-10-27,10.4,63069,4,81.5,31,2,3.0,Yes
+EMP0237,Arjun Malhotra 237,Female,45,Finance,Finance Executive,2025-01-06,3.8,41499,3,99.8,27,0,3.0,No
+EMP0238,Rahul Jain 238,Female,46,Finance,Accountant,2019-07-31,7.0,74528,4,91.8,31,1,3.0,No
+EMP0239,Meera Nair 239,Other,58,IT,Data Analyst,2022-02-12,4.0,67396,4,94.6,1,0,5.0,No
+EMP0240,Rohan Gupta 240,Female,52,IT,IT Support,2017-07-24,10.4,106818,3,98.6,42,2,4.0,No
+EMP0241,Sana Khan 241,Other,58,Sales,Account Manager,2020-06-29,7.1,57805,5,,55,1,4.0,No
+EMP0242,Dev Patel 242,Other,59,Customer Support,Team Lead,2023-02-26,5.9,36075,2,94.0,15,1,2.0,No
+EMP0243,Ishaan Sethi 243,Other,46,Operations,Team Lead,2024-06-09,2.3,37712,4,85.9,6,0,2.0,No
+EMP0244,Ananya Singh 244,Female,57,Sales,Business Development Executive,2018-06-24,8.7,57978,3,87.6,49,2,3.0,Yes
+EMP0245,Diya Iyer 245,Female,28,Marketing,Marketing Executive,2025-04-28,3.9,60593,2,97.4,19,0,3.0,No
+EMP0246,Aditya Das 246,Other,49,Marketing,Marketing Executive,2024-02-05,4.1,49194,3,100.0,19,1,4.0,Yes
+EMP0247,Rahul Jain 247,Other,36,IT,Data Analyst,2021-10-14,4.3,63474,3,88.7,35,0,5.0,No
+EMP0248,Arjun Malhotra 248,Male,48,HR,HR Executive,2020-06-08,5.1,58619,4,95.7,12,0,4.0,No
+EMP0249,Vivaan Rao 249,Other,25,Finance,Finance Executive,2022-06-22,3.4,44285,4,92.0,11,0,3.0,No
+EMP0250,Tara Menon 250,Male,54,Customer Support,Support Specialist,2023-03-02,3.5,34021,3,86.1,25,1,3.0,No
+EMP0251,Sana Khan 251,Other,40,Customer Support,Team Lead,2022-11-21,4.9,47251,4,100.0,20,1,3.0,Yes
+EMP0252,Isha Kapoor 252,Other,45,HR,HR Analyst,2020-09-09,7.1,44687,4,95.8,27,1,3.0,No
+EMP0253,Diya Iyer 253,Male,39,HR,Recruiter,2017-07-28,8.6,53283,4,90.6,39,2,5.0,No
+EMP0254,Isha Kapoor 254,Male,56,HR,Recruiter,2021-09-01,6.4,48161,3,88.7,31,1,4.0,No
+EMP0255,Diya Iyer 255,Other,35,Sales,Sales Executive,2019-04-11,6.3,57108,3,88.8,18,1,4.0,No
+EMP0256,Arjun Malhotra 256,Female,57,Sales,Sales Executive,2017-04-12,9.2,65995,4,92.7,23,3,4.0,No
+EMP0257,Neha Joshi 257,Male,40,IT,Data Analyst,2025-10-23,3.6,58763,3,88.5,22,1,3.0,No
+EMP0258,Arjun Malhotra 258,Male,58,Customer Support,Team Lead,2023-09-23,3.1,34635,4,96.8,40,0,2.0,Yes
+EMP0259,Dev Patel 259,Female,57,Customer Support,Support Associate,2019-12-07,7.6,51704,4,88.1,10,1,5.0,No
+EMP0260,Kabir Mehta 260,Other,27,Customer Support,Team Lead,2017-07-09,11.7,59786,4,96.8,58,3,5.0,No
+EMP0261,Vivaan Rao 261,Other,36,customer support,Support Associate,2017-08-22,10.6,47485,4,95.7,48,1,3.0,No
+EMP0262,Sana Khan 262,Female,49,Marketing,SEO Analyst,2016-11-05,11.1,62098,5,95.9,5,1,3.0,No
+EMP0263,Rohan Gupta 263,Other,58,Marketing,SEO Analyst,2016-01-11,12.9,65891,4,84.0,5,2,4.0,No
+EMP0264,Dev Patel 264,Female,48,Marketing,Marketing Executive,2025-04-01,1.0,30074,3,93.2,53,0,3.0,No
+EMP0265,Karan Bhatia 265,Female,24,Customer Support,Support Specialist,2016-07-07,9.3,54652,4,88.5,29,3,2.0,No
+EMP0266,Rohan Gupta 266,Other,33,IT,IT Support,2023-09-21,5.3,71227,5,84.7,19,1,5.0,No
+EMP0267,Neha Joshi 267,Female,26,Finance,Financial Analyst,2020-03-03,7.9,63226,4,86.9,3,1,4.0,No
+EMP0268,Aarav Sharma 268,Other,27,Operations,Operations Executive,2016-01-05,10.3,58408,2,93.2,37,2,3.0,No
+EMP0269,Aditya Das 269,Female,48,Finance,Accountant,2023-10-13,2.2,42685,2,91.1,24,0,4.0,Yes
+EMP0270,Tara Menon 270,Other,45,Finance,Accountant,2024-09-03,4.0,61969,4,110.0,41,1,2.0,No
+EMP0271,Arjun Malhotra 271,Male,43,HR,Recruiter,2024-02-07,2.2,46915,4,87.4,58,0,4.0,No
+EMP0272,Rohan Gupta 272,Male,28,IT,Data Analyst,2022-08-11,5.7,71208,3,100.0,27,1,4.0,No
+EMP0273,Meera Nair 273,Male,59,Sales,Business Development Executive,2024-02-01,3.8,32259,4,89.0,44,1,4.0,No
+EMP0274,Diya Iyer 274,Other,53,Sales,Business Development Executive,2018-02-11,10.3,71008,3,,3,2,3.0,Yes
+EMP0275,Dev Patel 275,Female,54,Sales,Sales Executive,2025-12-19,3.4,52239,5,90.0,59,0,2.0,No
+EMP0276,Arjun Malhotra 276,Male,32,Finance,Finance Executive,2024-07-21,2.7,51435,5,92.2,4,0,4.0,Yes
+EMP0277,Simran Kaur 277,Other,53,IT,IT Support,2019-03-19,8.7,84680,3,94.3,26,1,4.0,Yes
+EMP0278,Rohan Gupta 278,Female,38,Sales,Sales Executive,2016-12-08,9.7,67741,3,90.9,13,2,4.0,No
+EMP0279,Isha Kapoor 279,Male,36,Operations,Process Analyst,2016-08-25,9.7,58002,5,90.8,7,1,4.0,Yes
+EMP0280,Vivaan Rao 280,Other,21,IT,Data Analyst,2017-11-02,9.6,79692,3,90.9,33,1,2.0,Yes
+EMP0281,Priya Verma 281,Female,42,IT,Software Developer,2025-01-18,2.1,59962,3,100.0,16,0,3.0,No
+EMP0282,Priya Verma 282,Male,31,Customer Support,Team Lead,2020-02-15,5.9,49454,4,91.4,57,1,3.0,No
+EMP0283,Aditi Roy 283,Male,51,HR,HR Executive,2020-01-30,6.9,61033,2,91.0,59,2,4.0,No
+EMP0284,Priya Verma 284,Male,47,Finance,Accountant,2024-01-29,2.6,34358,4,88.0,36,0,2.0,No
+EMP0285,Aarav Sharma 285,Female,23,HR,HR Analyst,2020-06-30,5.2,36877,3,91.2,18,1,3.0,No
+EMP0286,Arjun Malhotra 286,Other,57,HR,Recruiter,2024-10-18,1.8,40619,4,100.0,29,0,4.0,No
+EMP0287,Aarav Sharma 287,Female,30,Sales,Sales Executive,2016-01-27,13.1,76162,1,91.9,34,2,4.0,No
+EMP0288,Kabir Mehta 288,Other,40,IT,IT Support,2017-03-01,9.1,82513,5,81.9,26,1,5.0,No
+EMP0289,Dev Patel 289,Male,23,Finance,Accountant,2018-08-06,10.4,71866,3,96.9,44,2,3.0,No
+EMP0290,Aditya Das 290,Female,46,Sales,Sales Executive,2016-11-02,10.9,57338,2,98.7,42,2,3.0,No
+EMP0291,Ananya Singh 291,Male,41,Operations,Team Lead,2019-07-26,7.7,58504,3,90.9,60,1,2.0,No
+EMP0292,Ananya Singh 292,Male,49,IT,Data Analyst,2021-03-23,5.4,71422,2,100.0,22,1,3.0,No
+EMP0293,Sana Khan 293,Female,40,HR,HR Analyst,2025-04-07,3.0,44678,4,94.2,13,0,2.0,No
+EMP0294,Simran Kaur 294,Male,40,Sales,Sales Executive,2018-12-01,9.8,62109,3,88.8,60,1,4.0,No
+EMP0295,Sana Khan 295,Other,27,IT,IT Support,2025-01-05,3.6,68771,2,88.7,3,0,2.0,No
+EMP0296,Karan Bhatia 296,Male,26,Operations,Team Lead,2022-07-13,5.2,50476,5,90.6,4,1,5.0,No
+EMP0297,Aarav Sharma 297,Female,28,IT,QA Engineer,2016-06-23,12.7,88233,2,94.7,59,2,4.0,No
+EMP0298,Tara Menon 298,Other,32,Operations,Process Analyst,2019-12-20,6.3,59660,3,90.4,17,1,5.0,Yes
+EMP0299,Arjun Malhotra 299,Other,39,HR,HR Analyst,2021-08-05,5.5,48001,4,88.1,3,1,3.0,Yes
+EMP0300,Simran Kaur 300,Female,36,Customer Support,Team Lead,2023-01-27,6.3,43350,4,94.9,1,1,4.0,No
+EMP0301,Vivaan Rao 301,Male,53,Finance,Finance Executive,2019-08-10,7.4,68495,3,88.4,20,1,1.0,No
+EMP0302,Simran Kaur 302,Other,54,Customer Support,Support Specialist,2020-01-04,8.5,55945,5,99.8,10,2,3.0,No
+EMP0303,Sana Khan 303,Other,57,IT,Data Analyst,2025-06-29,3.9,65619,3,100.0,59,0,3.0,No
+EMP0304,Priya Verma 304,Male,57,IT,QA Engineer,2022-04-27,3.7,54007,5,86.8,53,0,4.0,No
+EMP0305,Isha Kapoor 305,Female,59,IT,Data Analyst,2018-06-15,7.0,52851,3,100.0,21,1,4.0,No
+EMP0306,Rahul Jain 306,Other,30,IT,Software Developer,2022-07-30,5.7,72374,2,92.7,7,1,5.0,No
+EMP0307,Aditya Das 307,Male,40,IT,QA Engineer,2019-08-14,6.3,70370,2,87.4,60,1,4.0,No
+EMP0308,Isha Kapoor 308,Other,43,Operations,Team Lead,2018-07-03,9.6,77288,4,93.6,24,1,4.0,No
+EMP0309,Diya Iyer 309,Male,57,IT,IT Support,2016-05-12,9.8,77523,3,96.6,51,2,4.0,Yes
+EMP0310,Aditya Das 310,Female,25,Finance,Finance Executive,2018-09-01,8.1,68059,3,94.1,40,2,4.0,No
+EMP0311,Karan Bhatia 311,Other,34,IT,QA Engineer,2018-10-19,9.4,68101,3,95.4,50,3,4.0,Yes
+EMP0312,Dev Patel 312,Other,47,Marketing,Marketing Executive,2021-07-12,7.4,70711,3,99.7,24,2,4.0,No
+EMP0313,Ananya Singh 313,Male,35,Customer Support,Team Lead,2017-10-28,9.4,62103,4,90.4,2,1,1.0,No
+EMP0314,Diya Iyer 314,Other,45,Finance,Accountant,2017-10-21,10.5,62412,4,92.4,57,3,3.0,No
+EMP0315,Simran Kaur 315,Other,31,IT,IT Support,2022-10-23,6.2,68021,2,98.5,6,1,3.0,No
+EMP0316,Kabir Mehta 316,Male,37,Operations,Team Lead,2023-05-29,3.1,33478,3,100.0,3,0,4.0,No
+EMP0317,Isha Kapoor 317,Other,48,Finance,Accountant,2016-12-24,9.6,66748,4,90.9,38,1,3.0,Yes
+EMP0318,Simran Kaur 318,Female,51,finance,Accountant,2025-06-18,0.4,36984,4,84.7,30,0,5.0,No
+EMP0319,Dev Patel 319,Male,45,HR,Recruiter,2020-02-22,6.0,56334,2,93.4,28,1,3.0,No
+EMP0320,Ishaan Sethi 320,Female,27,HR,HR Analyst,2016-12-17,11.1,55391,4,86.5,26,2,4.0,No
+EMP0321,Ishaan Sethi 321,Other,51,Sales,Business Development Executive,2022-06-03,6.5,54771,3,100.0,5,1,5.0,No
+EMP0322,Kabir Mehta 322,Male,30,Sales,Business Development Executive,2017-05-07,11.9,68834,3,85.5,60,2,5.0,No
+EMP0323,Rohan Gupta 323,Male,48,Marketing,Marketing Executive,2018-04-07,11.1,65024,4,91.6,53,2,3.0,No
+EMP0324,Ishaan Sethi 324,Female,46,Marketing,Content Specialist,2022-03-11,4.5,31317,3,,29,1,4.0,No
+EMP0325,Ananya Singh 325,Female,30,IT,IT Support,2017-08-30,10.0,74838,4,96.5,60,3,5.0,No
+EMP0326,Kabir Mehta 326,Other,43,Customer Support,Team Lead,2025-11-04,1.2,42984,3,98.6,31,0,1.0,No
+EMP0327,Vivaan Rao 327,Female,46,Sales,Business Development Executive,2016-06-07,10.6,65515,4,87.5,44,2,1.0,No
+EMP0328,Meera Nair 328,Other,40,IT,QA Engineer,2019-06-27,7.1,93836,3,93.3,44,2,5.0,No
+EMP0329,Diya Iyer 329,Other,38,Marketing,SEO Analyst,2024-03-04,2.9,46347,4,92.9,12,0,3.0,No
+EMP0330,Dev Patel 330,Male,24,Customer Support,Support Specialist,2021-10-11,6.8,48069,2,92.3,45,1,2.0,No
+EMP0331,Karan Bhatia 331,Other,33,HR,HR Executive,2025-05-21,0.3,33032,1,90.3,3,0,4.0,No
+EMP0332,Dev Patel 332,Other,28,Marketing,Content Specialist,2023-08-22,1.9,43520,3,90.3,38,0,3.0,No
+EMP0333,Isha Kapoor 333,Other,31,Finance,Financial Analyst,2025-05-24,3.6,-47354,4,93.5,44,1,3.0,No
+EMP0334,Aarav Sharma 334,Female,35,Customer Support,Support Associate,2023-04-05,3.1,36373,3,100.0,41,0,3.0,No
+EMP0335,Vivaan Rao 335,Female,32,HR,HR Analyst,2022-09-28,5.9,33571,3,98.5,38,1,4.0,No
+EMP0336,Sana Khan 336,Other,50,Marketing,SEO Analyst,2018-10-29,7.5,66497,3,82.6,33,1,4.0,Yes
+EMP0337,Vivaan Rao 337,Female,59,Operations,Team Lead,2019-03-03,7.4,53217,2,91.1,4,1,5.0,No
+EMP0338,Tara Menon 338,Female,40,Operations,Team Lead,2018-02-10,7.9,47375,4,89.1,57,2,4.0,No
+EMP0339,Priya Verma 339,Other,29,Operations,Process Analyst,2024-02-02,1.4,33103,3,100.0,18,0,5.0,No
+EMP0340,Ishaan Sethi 340,Female,33,Operations,Team Lead,2019-11-06,8.5,64481,3,99.4,34,1,5.0,No
+EMP0341,Isha Kapoor 341,Other,56,Customer Support,Support Associate,2018-01-11,8.6,55397,3,87.4,47,1,4.0,No
+EMP0342,Vivaan Rao 342,Other,26,Finance,Finance Executive,2018-06-29,8.3,60595,4,95.4,19,1,4.0,No
+EMP0343,Ananya Singh 343,Other,28,Finance,Financial Analyst,2021-04-11,4.4,45320,4,96.6,37,1,3.0,No
+EMP0344,Karan Bhatia 344,Male,40,Marketing,Content Specialist,2020-08-19,5.0,49812,4,91.1,8,1,3.0,No
+EMP0345,Vivaan Rao 345,Male,32,Finance,Finance Executive,2024-09-25,1.0,52130,3,95.2,11,0,4.0,Yes
+EMP0346,Aditi Roy 346,Female,57,Customer Support,Support Associate,2024-07-28,1.5,31800,4,98.8,49,0,,No
+EMP0347,Ishaan Sethi 347,Male,45,Marketing,SEO Analyst,2016-01-20,9.5,55160,3,96.1,23,3,5.0,No
+EMP0348,Isha Kapoor 348,Male,36,IT,Software Developer,2018-07-15,9.7,81801,3,91.5,8,3,3.0,No
+EMP0349,Kabir Mehta 349,Female,40,Customer Support,Support Associate,2019-04-06,8.0,51761,3,86.7,33,1,3.0,No
+EMP0350,Kabir Mehta 350,Male,33,Marketing,SEO Analyst,2017-11-06,11.4,73986,5,92.1,25,3,3.0,No
+EMP0351,Simran Kaur 351,Other,58,Operations,Operations Executive,2021-08-28,4.4,44518,3,98.2,41,1,3.0,No
+EMP0352,Vivaan Rao 352,Female,27,IT,Software Developer,2023-05-01,5.4,58907,2,86.0,7,0,3.0,Yes
+EMP0353,Tara Menon 353,Other,34,Operations,Operations Executive,2023-10-18,4.4,37632,1,96.0,26,1,4.0,No
+EMP0354,Vivaan Rao 354,Other,27,HR,Recruiter,2021-09-26,6.6,44202,2,100.0,7,2,3.0,No
+EMP0355,Neha Joshi 355,Male,47,HR,Recruiter,2019-04-24,6.7,39259,4,100.0,58,1,4.0,No
+EMP0356,Ananya Singh 356,Female,28,IT,Software Developer,2025-05-14,2.3,59725,3,92.5,60,0,4.0,Yes
+EMP0357,Sana Khan 357,Other,50,Operations,Operations Executive,2019-04-27,7.2,51370,2,95.0,52,1,5.0,No
+EMP0358,Sana Khan 358,Female,28,Finance,Financial Analyst,2017-01-24,11.8,73201,5,,0,2,4.0,No
+EMP0359,Rahul Jain 359,Other,26,Sales,Account Manager,2020-03-06,8.5,63093,3,93.8,25,1,5.0,No
+EMP0360,Ananya Singh 360,Female,47,Customer Support,Support Specialist,2023-04-11,5.7,42286,3,92.7,8,1,5.0,No
+EMP0361,Kabir Mehta 361,Female,57,Sales,Account Manager,2023-08-10,3.6,52271,4,84.4,49,0,4.0,No
+EMP0362,Dev Patel 362,Other,47,Marketing,Marketing Executive,2020-12-10,4.7,41285,3,96.7,20,1,4.0,No
+EMP0363,Sana Khan 363,Other,42,Sales,Sales Executive,2021-10-27,5.7,56510,4,92.1,6,0,4.0,No
+EMP0364,Ishaan Sethi 364,Female,45,Operations,Team Lead,2017-08-31,11.1,64872,4,94.7,39,3,1.0,No
+EMP0365,Rahul Jain 365,Female,31,Customer Support,Support Specialist,2016-11-02,11.6,56085,3,89.1,21,2,2.0,No
+EMP0366,Diya Iyer 366,Other,26,Customer Support,Support Associate,2021-02-23,6.0,46057,4,88.1,5,1,3.0,Yes
+EMP0367,Meera Nair 367,Other,27,Operations,Operations Executive,2020-07-10,6.5,55968,4,84.5,0,2,4.0,No
+EMP0368,Tara Menon 368,Female,50,Sales,Sales Executive,2019-10-28,7.0,66095,2,95.4,14,1,3.0,No
+EMP0369,Meera Nair 369,Other,44,Operations,Team Lead,2024-01-11,3.2,46705,2,97.9,42,0,1.0,No
+EMP0370,Arjun Malhotra 370,Male,27,Sales,Account Manager,2016-07-06,12.5,84541,3,98.1,52,2,2.0,No
+EMP0371,Dev Patel 371,Male,34,Customer Support,Support Specialist,2021-02-15,7.6,39059,3,86.6,21,2,4.0,Yes
+EMP0372,Aditi Roy 372,Other,50,Customer Support,Support Specialist,2023-05-21,4.4,37625,3,93.1,31,1,4.0,Yes
+EMP0373,Aditya Das 373,Other,32,Marketing,Content Specialist,2023-10-04,4.0,52633,4,89.4,8,1,3.0,No
+EMP0374,Aditi Roy 374,Other,59,Marketing,SEO Analyst,2023-10-07,4.7,52061,3,89.2,21,0,3.0,Yes
+EMP0375,Meera Nair 375,Other,53,Operations,Team Lead,2019-05-09,9.4,56427,4,86.0,20,2,3.0,No
+EMP0376,Simran Kaur 376,Female,29,Finance,Finance Executive,2023-12-19,4.1,46937,5,86.2,32,0,4.0,No
+EMP0377,Aarav Sharma 377,Female,47,Sales,Business Development Executive,2023-07-24,4.8,45798,4,98.3,18,0,4.0,No
+EMP0378,Meera Nair 378,Male,24,HR,HR Executive,2018-03-29,8.2,50347,4,100.0,18,1,2.0,Yes
+EMP0379,Neha Joshi 379,Other,23,Customer Support,Team Lead,2020-01-09,8.7,54413,2,93.9,55,2,4.0,No
+EMP0380,Aditya Das 380,Other,39,Customer Support,Team Lead,2023-10-09,4.3,36114,5,96.5,24,0,5.0,No
+EMP0381,Sana Khan 381,Other,37,IT,Software Developer,2018-04-11,9.6,70612,4,93.6,55,1,4.0,No
+EMP0382,Isha Kapoor 382,Male,59,Sales,Business Development Executive,2018-03-15,10.3,85643,5,92.5,18,1,3.0,No
+EMP0383,Aarav Sharma 383,Female,28,Operations,Team Lead,2020-03-25,5.3,57904,3,89.5,16,1,2.0,No
+EMP0384,Sana Khan 384,Male,30,Marketing,Content Specialist,2016-06-12,9.6,62754,3,100.0,3,1,3.0,No
+EMP0385,Rohan Gupta 385,Female,41,Customer Support,Team Lead,2021-11-22,4.4,37614,3,100.0,4,1,3.0,No
+EMP0386,Aarav Sharma 386,Male,42,HR,HR Executive,2019-09-18,7.1,58336,3,90.2,48,1,5.0,No
+EMP0387,Aditya Das 387,Female,49,Operations,Process Analyst,2018-09-11,10.3,66961,4,97.9,39,2,5.0,No
+EMP0388,Diya Iyer 388,Male,45,Customer Support,Support Associate,2018-11-16,8.7,55107,3,85.1,58,1,3.0,No
+EMP0389,Arjun Malhotra 389,Other,33,Finance,Finance Executive,2019-08-05,7.9,57991,5,91.8,10,2,4.0,No
+EMP0390,Kabir Mehta 390,Male,34,Marketing,Marketing Executive,2022-01-11,6.7,55227,4,96.1,47,1,4.0,No
+EMP0391,Neha Joshi 391,Female,42,Marketing,Content Specialist,2016-06-04,9.3,63497,2,86.3,50,1,4.0,No
+EMP0392,Tara Menon 392,Male,49,Marketing,SEO Analyst,2023-01-25,4.0,51668,3,96.1,24,1,4.0,No
+EMP0393,Tara Menon 393,Male,58,Customer Support,Team Lead,2016-07-05,11.7,62272,2,98.4,59,3,3.0,No
+EMP0394,Simran Kaur 394,Female,45,Finance,Financial Analyst,2020-06-06,8.3,71354,1,95.3,10,2,2.0,No
+EMP0395,Simran Kaur 395,Male,40,Operations,Operations Executive,2023-08-06,5.4,50032,5,84.7,55,1,5.0,Yes
+EMP0396,Sana Khan 396,Male,21,IT,Software Developer,2022-06-03,5.4,69521,3,94.0,60,1,3.0,No
+EMP0397,Dev Patel 397,Male,53,Marketing,Content Specialist,2017-08-06,8.5,62156,3,86.6,53,1,3.0,No
+EMP0398,Diya Iyer 398,Female,50,Customer Support,Team Lead,2023-03-25,4.4,35162,3,98.3,4,0,2.0,No
+EMP0399,Meera Nair 399,Other,36,Finance,Accountant,2017-02-13,9.4,67186,2,96.4,12,1,3.0,No
+EMP0400,Neha Joshi 400,Other,57,Sales,Sales Executive,2022-05-10,4.5,52458,3,93.1,27,1,1.0,Yes
+EMP0401,Sana Khan 401,Female,48,Operations,Team Lead,2019-02-07,9.7,67498,2,90.4,46,1,5.0,No
+EMP0402,Rohan Gupta 402,Other,27,Marketing,Content Specialist,2017-12-20,10.0,64674,2,90.7,17,2,5.0,No
+EMP0403,Simran Kaur 403,Other,53,IT,Software Developer,2023-01-31,2.5,54183,4,91.5,25,0,5.0,No
+EMP0404,Rohan Gupta 404,Female,30,Marketing,Content Specialist,2020-02-07,6.9,57809,5,90.6,37,1,2.0,No
+EMP0405,Isha Kapoor 405,Male,21,Finance,Finance Executive,2023-06-07,2.9,61195,5,88.5,39,0,4.0,No
+EMP0406,Vivaan Rao 406,Female,30,Sales,Business Development Executive,2024-04-02,4.1,49870,5,90.8,2,1,4.0,No
+EMP0407,Aditya Das 407,Male,34,HR,HR Executive,2021-10-22,7.2,63376,3,94.0,30,1,5.0,Yes
+EMP0408,Dev Patel 408,Other,38,Operations,Team Lead,2025-05-12,3.0,51372,4,85.6,36,0,3.0,No
+EMP0409,Diya Iyer 409,Female,54,Customer Support,Support Associate,2018-10-27,8.1,51692,5,97.4,33,1,3.0,No
+EMP0410,Sana Khan 410,Other,53,Sales,Sales Executive,2025-11-21,0.1,41857,3,98.3,4,0,3.0,No
+EMP0411,Aditi Roy 411,Male,35,Operations,Operations Executive,2020-08-25,8.0,53554,4,100.0,30,1,3.0,No
+EMP0412,Isha Kapoor 412,Female,29,HR,HR Executive,2022-06-07,5.4,64396,2,91.2,32,1,5.0,No
+EMP0413,Tara Menon 413,Female,46,HR,HR Analyst,2022-09-20,6.6,49613,4,100.0,56,1,5.0,No
+EMP0414,Isha Kapoor 414,Other,31,Customer Support,Support Specialist,2018-06-17,10.3,64279,4,90.4,50,2,4.0,No
+EMP0415,Ishaan Sethi 415,Other,50,Operations,Process Analyst,2022-09-09,5.1,46951,3,91.6,24,1,2.0,Yes
+EMP0416,Ananya Singh 416,Male,59,Marketing,Marketing Executive,2017-01-29,9.0,52061,5,88.4,38,3,5.0,No
+EMP0417,Priya Verma 417,Other,29,Marketing,Content Specialist,2022-10-07,4.8,43950,1,89.2,60,0,4.0,No
+EMP0418,Neha Joshi 418,Male,35,Sales,Account Manager,2024-12-30,2.3,46494,4,94.2,22,0,3.0,No
+EMP0419,Aarav Sharma 419,Female,55,Finance,Finance Executive,2020-07-31,5.9,71029,1,88.0,47,1,4.0,Yes
+EMP0420,Dev Patel 420,Female,41,Operations,Operations Executive,2020-08-01,6.3,59305,2,91.9,41,1,3.0,No
+EMP0421,Diya Iyer 421,Female,46,Sales,Account Manager,2024-06-19,1.8,45134,4,96.4,35,0,3.0,No
+EMP0422,Isha Kapoor 422,Male,43,Finance,Finance Executive,2024-09-06,3.6,44108,4,94.9,54,1,4.0,No
+EMP0423,Aarav Sharma 423,Male,46,HR,HR Analyst,2024-10-24,2.0,42078,4,95.5,44,0,2.0,No
+EMP0424,Rahul Jain 424,Female,51,Customer Support,Support Associate,2022-09-24,4.4,42561,2,100.0,14,0,2.0,Yes
+EMP0425,Arjun Malhotra 425,Other,54,Sales,Business Development Executive,2019-03-19,9.1,59043,4,90.3,60,2,4.0,No
+EMP0426,Sana Khan 426,Male,39,Customer Support,Team Lead,2018-03-08,7.4,45135,4,90.2,33,1,4.0,No
+EMP0427,Aarav Sharma 427,Other,31,Operations,Operations Executive,2016-12-21,12.4,63755,4,98.9,22,2,3.0,No
+EMP0428,Neha Joshi 428,Other,26,operations,Operations Executive,2022-03-01,4.4,57460,4,90.1,58,0,3.0,No
+EMP0429,Aditya Das 429,Male,46,HR,Recruiter,2022-06-12,3.0,38106,3,95.4,32,1,4.0,No
+EMP0430,Neha Joshi 430,Female,37,Customer Support,Team Lead,2025-10-28,1.7,31267,4,96.2,16,0,5.0,No
+EMP0431,Neha Joshi 431,Other,50,Customer Support,Support Specialist,2022-07-31,6.3,46845,3,85.4,16,2,,No
+EMP0432,Aditya Das 432,Male,41,Operations,Operations Executive,2020-08-16,8.6,68806,3,100.0,0,1,3.0,Yes
+EMP0433,Arjun Malhotra 433,Female,51,Sales,Sales Executive,2019-07-09,7.3,54727,5,91.1,17,1,5.0,No
+EMP0434,Sana Khan 434,Male,36,Operations,Operations Executive,2024-03-31,2.1,44153,3,94.7,14,0,4.0,No
+EMP0435,Priya Verma 435,Female,28,Customer Support,Support Associate,2016-11-17,11.2,61556,4,100.0,39,3,4.0,No
+EMP0436,Ishaan Sethi 436,Female,41,Finance,Finance Executive,2021-07-09,7.5,61348,5,89.0,36,1,3.0,No
+EMP0437,Isha Kapoor 437,Female,57,Marketing,Marketing Executive,2017-06-09,8.2,49817,4,89.3,30,2,3.0,No
+EMP0438,Vivaan Rao 438,Male,41,IT,IT Support,2023-09-24,1.7,55939,4,100.0,24,0,3.0,No
+EMP0439,Sana Khan 439,Female,36,Sales,Account Manager,2019-01-08,8.3,57930,4,94.1,23,2,3.0,No
+EMP0440,Neha Joshi 440,Other,38,Customer Support,Support Specialist,2021-01-20,5.1,42661,2,98.9,36,1,4.0,No
+EMP0441,Ishaan Sethi 441,Other,33,Marketing,SEO Analyst,2017-08-20,11.0,84239,4,90.3,30,3,3.0,No
+EMP0442,Arjun Malhotra 442,Female,52,Operations,Process Analyst,2019-05-13,7.1,51490,4,98.2,3,1,2.0,Yes
+EMP0443,Sana Khan 443,Other,27,Marketing,Content Specialist,2021-01-16,7.4,62286,3,,23,1,,No
+EMP0444,Diya Iyer 444,Other,57,Sales,Sales Executive,2022-06-16,5.6,59309,3,91.2,49,1,3.0,No
+EMP0445,Aditi Roy 445,Other,45,Marketing,Marketing Executive,2022-11-18,3.7,52396,4,98.5,9,0,4.0,No
+EMP0446,Vivaan Rao 446,Other,46,Sales,Business Development Executive,2025-07-09,3.5,55805,2,95.5,21,0,3.0,No
+EMP0447,Aarav Sharma 447,Male,38,Operations,Process Analyst,2025-12-14,1.2,47104,4,98.8,23,0,3.0,No
+EMP0448,Diya Iyer 448,Other,37,Operations,Operations Executive,2024-05-04,3.9,55955,2,96.2,10,0,2.0,Yes
+EMP0449,Rahul Jain 449,Female,46,IT,Software Developer,2021-11-16,6.6,66935,2,93.7,16,1,2.0,No
+EMP0450,Aditya Das 450,Female,39,HR,HR Executive,2020-12-20,7.0,61318,2,88.9,53,1,1.0,No
+EMP0451,Dev Patel 451,Female,38,Marketing,Content Specialist,2022-02-24,5.0,54088,5,91.0,44,1,4.0,No
+EMP0452,Vivaan Rao 452,Male,55,Sales,Business Development Executive,2019-06-22,9.6,65212,3,99.4,14,3,3.0,No
+EMP0453,Diya Iyer 453,Female,21,Finance,Accountant,2021-11-13,6.8,62513,4,93.2,22,1,3.0,Yes
+EMP0454,Aditi Roy 454,Female,48,Finance,Accountant,2024-12-12,1.6,37229,3,96.7,0,0,3.0,No
+EMP0455,Tara Menon 455,Other,45,HR,HR Executive,2025-04-16,1.6,44182,3,100.0,27,0,3.0,No
+EMP0456,Meera Nair 456,Male,39,Operations,Process Analyst,2023-04-10,5.1,47700,4,94.1,26,1,4.0,No
+EMP0457,Aarav Sharma 457,Male,49,Operations,Process Analyst,2019-01-19,9.2,61660,3,100.0,20,3,2.0,No
+EMP0458,Aditya Das 458,Female,38,IT,QA Engineer,2017-05-27,10.9,78358,4,94.4,14,3,2.0,No
+EMP0459,Rohan Gupta 459,Other,44,Finance,Financial Analyst,2021-03-14,7.0,66314,1,93.9,5,1,2.0,No
+EMP0460,Rahul Jain 460,Female,33,Marketing,Marketing Executive,2025-06-08,1.0,38366,3,94.0,0,0,5.0,No
+EMP0461,Meera Nair 461,Female,23,HR,HR Analyst,2018-03-26,9.0,65457,4,87.9,33,2,3.0,No
+EMP0462,Priya Verma 462,Other,23,HR,HR Analyst,2024-05-08,4.8,48861,3,89.5,16,0,4.0,No
+EMP0463,Neha Joshi 463,Male,36,HR,HR Executive,2023-02-05,4.1,53993,1,110.0,50,0,4.0,No
+EMP0464,Priya Verma 464,Male,59,IT,IT Support,2017-09-26,9.2,69768,2,,10,1,2.0,No
+EMP0465,Sana Khan 465,Female,30,Finance,Finance Executive,2023-11-12,3.7,65648,2,92.7,31,0,3.0,No
+EMP0466,Meera Nair 466,Other,22,Operations,Operations Executive,2023-09-24,3.2,41302,4,100.0,16,1,3.0,No
+EMP0467,Simran Kaur 467,Male,33,Operations,Process Analyst,2022-05-10,3.8,36856,3,82.0,46,0,3.0,No
+EMP0468,Isha Kapoor 468,Male,49,IT,Data Analyst,2019-04-26,9.4,79618,4,90.5,29,3,4.0,No
+EMP0469,Simran Kaur 469,Male,36,Sales,Account Manager,2019-08-06,8.7,55213,4,96.5,34,1,3.0,No
+EMP0470,Isha Kapoor 470,Male,41,Sales,Account Manager,2020-08-05,7.4,61299,2,90.2,33,2,1.0,No
+EMP0471,Dev Patel 471,Female,52,HR,HR Executive,2018-02-23,7.7,46953,4,97.4,53,1,4.0,No
+EMP0472,Rohan Gupta 472,Female,35,IT,QA Engineer,2022-10-17,5.5,71835,1,92.5,58,1,4.0,No
+EMP0473,Tara Menon 473,Female,24,Customer Support,Team Lead,2020-01-18,7.6,58971,5,87.6,26,1,4.0,Yes
+EMP0474,Rahul Jain 474,Male,25,Sales,Sales Executive,2025-05-10,1.3,32991,5,89.5,33,0,2.0,No
+EMP0475,Dev Patel 475,Female,36,HR,HR Analyst,2022-05-23,5.5,49454,3,94.2,47,0,4.0,No
+EMP0476,Simran Kaur 476,Other,48,Operations,Process Analyst,2025-11-25,0.0,35393,4,94.8,35,0,3.0,No
+EMP0477,Aditya Das 477,Other,41,Marketing,SEO Analyst,2022-03-03,7.2,48214,3,100.0,23,1,4.0,No
+EMP0478,Rahul Jain 478,Male,55,HR,HR Analyst,2018-05-26,8.5,56717,4,98.6,47,1,3.0,No
+EMP0479,Arjun Malhotra 479,Female,39,Operations,Operations Executive,2022-09-06,2.8,46282,2,95.3,56,0,1.0,No
+EMP0480,Kabir Mehta 480,Female,56,IT,QA Engineer,2021-09-25,5.9,72083,5,95.2,9,1,1.0,No
+EMP0481,Rohan Gupta 481,Other,36,Finance,Finance Executive,2018-08-12,7.8,68590,3,99.6,36,1,4.0,No
+EMP0482,Dev Patel 482,Female,32,Finance,Financial Analyst,2021-06-22,7.2,63556,4,96.5,36,2,4.0,No
+EMP0483,Tara Menon 483,Male,42,IT,Software Developer,2019-11-26,9.0,73660,3,100.0,59,3,5.0,No
+EMP0484,Kabir Mehta 484,Male,45,Operations,Team Lead,2016-08-09,10.0,57495,2,100.0,34,2,3.0,No
+EMP0485,Kabir Mehta 485,Male,46,Operations,Team Lead,2020-12-30,7.4,55232,4,85.8,5,1,3.0,No
+EMP0486,Kabir Mehta 486,Male,51,Finance,Accountant,2022-05-29,6.0,60014,4,89.6,16,2,3.0,No
+EMP0487,Aditi Roy 487,Female,33,Marketing,Content Specialist,2021-06-21,5.5,58651,4,89.7,35,1,3.0,No
+EMP0488,Aarav Sharma 488,Female,26,Operations,Team Lead,2017-04-05,10.8,61028,3,83.6,22,2,3.0,No
+EMP0489,Rohan Gupta 489,Male,49,HR,Recruiter,2022-12-27,3.0,40569,2,80.9,52,0,3.0,No
+EMP0490,Ananya Singh 490,Female,36,Operations,Operations Executive,2022-12-18,6.2,41951,4,96.8,52,1,1.0,No
+EMP0491,Kabir Mehta 491,Other,22,Marketing,SEO Analyst,2019-09-21,6.5,60766,3,95.1,13,1,,No
+EMP0492,Tara Menon 492,Female,22,Operations,Team Lead,2020-03-22,7.5,49309,4,92.8,2,1,3.0,No
+EMP0493,Rahul Jain 493,Male,21,IT,IT Support,2016-09-29,10.2,77466,3,87.2,54,2,5.0,Yes
+EMP0494,Simran Kaur 494,Other,27,Marketing,Content Specialist,2019-07-16,7.8,69053,4,97.4,5,1,3.0,No
+EMP0495,Sana Khan 495,Other,36,IT,Software Developer,2021-12-08,4.7,61681,3,93.1,47,1,1.0,No
+EMP0496,Aarav Sharma 496,Other,53,Finance,Accountant,2019-02-03,9.6,69650,4,82.8,56,1,5.0,No
+EMP0497,Neha Joshi 497,Female,30,Finance,Accountant,2019-10-31,9.2,65042,4,89.6,5,1,4.0,No
+EMP0498,Kabir Mehta 498,Other,30,HR,HR Analyst,2020-10-12,8.5,50759,5,91.6,21,1,4.0,No
+EMP0499,Kabir Mehta 499,Other,33,Sales,Business Development Executive,2025-09-03,0.3,55016,4,96.2,57,0,3.0,No
+EMP0500,Aarav Sharma 500,Female,41,Sales,Sales Executive,2016-10-04,10.9,64034,5,95.9,7,2,3.0,No
+EMP0501,Kabir Mehta 501,Male,40,Marketing,SEO Analyst,2020-12-19,7.4,67323,4,97.6,40,1,2.0,Yes
+EMP0502,Diya Iyer 502,Male,59,IT,QA Engineer,2022-05-11,5.5,66308,4,89.8,14,1,3.0,No
+EMP0503,Neha Joshi 503,Male,51,Sales,Business Development Executive,2023-12-26,4.0,56152,3,95.0,24,0,3.0,Yes
+EMP0504,Karan Bhatia 504,Other,38,Marketing,Marketing Executive,2020-08-18,5.7,59534,4,96.2,12,1,2.0,No
+EMP0505,Aditya Das 505,Female,41,Marketing,Content Specialist,2025-09-20,1.5,50117,3,90.3,25,0,4.0,No
+EMP0506,Priya Verma 506,Male,57,Sales,Business Development Executive,2022-08-29,4.9,62972,4,94.0,45,1,4.0,No
+EMP0507,Meera Nair 507,Female,46,Sales,Business Development Executive,2024-03-30,1.3,59565,3,89.6,48,0,3.0,No
+EMP0508,Rohan Gupta 508,Other,48,Marketing,Marketing Executive,2019-04-20,8.6,72686,2,94.0,33,2,3.0,No
+EMP0509,Aarav Sharma 509,Male,32,Sales,Sales Executive,2024-09-24,3.0,43692,5,90.6,34,0,3.0,No
+EMP0510,Ananya Singh 510,Other,33,Marketing,Content Specialist,2025-11-23,1.3,40001,3,95.1,44,0,4.0,Yes
+EMP0511,Isha Kapoor 511,Female,44,Marketing,Content Specialist,2016-12-15,10.6,69170,3,90.1,50,2,3.0,No
+EMP0512,Karan Bhatia 512,Female,30,Sales,Business Development Executive,2017-10-26,11.1,68570,3,100.0,45,3,3.0,No
+EMP0513,Diya Iyer 513,Other,28,Operations,Operations Executive,2017-06-22,11.8,78005,1,95.2,48,2,1.0,No
+EMP0514,Tara Menon 514,Other,59,Customer Support,Support Associate,2025-11-24,1.5,33955,3,93.6,42,0,3.0,No
+EMP0515,Sana Khan 515,Male,56,IT,Data Analyst,2019-02-13,8.8,79742,4,87.9,52,2,1.0,Yes
+EMP0516,Isha Kapoor 516,Other,57,HR,HR Executive,2025-05-25,2.4,40332,3,84.7,5,0,2.0,No
+EMP0517,Meera Nair 517,Female,59,Finance,Finance Executive,2022-06-02,6.1,62411,3,96.2,29,1,5.0,No
+EMP0518,Vivaan Rao 518,Female,25,Finance,Financial Analyst,2024-07-03,2.6,46673,4,100.0,18,0,2.0,No
+EMP0519,Meera Nair 519,Female,54,Sales,Account Manager,2018-05-09,9.8,56453,4,85.7,6,3,3.0,No
+EMP0520,Diya Iyer 520,Female,37,Sales,Account Manager,2021-11-22,5.8,57156,4,98.2,59,1,4.0,No
+EMP0521,Arjun Malhotra 521,Other,35,Customer Support,Support Associate,2023-12-12,2.6,45593,3,90.7,7,0,3.0,No
+EMP0522,Vivaan Rao 522,Male,23,Marketing,SEO Analyst,2019-09-29,7.1,64322,4,92.8,13,2,4.0,No
+EMP0523,Tara Menon 523,Male,53,Finance,Financial Analyst,2022-03-02,4.5,53882,1,97.4,43,0,3.0,No
+EMP0524,Diya Iyer 524,Male,33,Customer Support,Support Associate,2019-09-15,9.0,56022,5,85.1,30,1,4.0,No
+EMP0525,Aditya Das 525,Other,55,Operations,Process Analyst,2019-10-04,7.5,65583,4,99.9,59,2,4.0,No
+EMP0526,Aarav Sharma 526,Female,34,Sales,Sales Executive,2022-06-23,5.7,50633,4,95.0,56,1,2.0,Yes
+EMP0527,Aditya Das 527,Other,55,Marketing,Content Specialist,2025-06-12,0.6,43968,4,94.3,11,0,5.0,No
+EMP0528,Ananya Singh 528,Female,47,IT,QA Engineer,2016-12-21,10.4,72849,3,89.6,28,2,3.0,No
+EMP0529,Ishaan Sethi 529,Female,33,Customer Support,Support Associate,2017-01-14,10.2,55362,1,98.9,30,2,3.0,No
+EMP0530,Rahul Jain 530,Other,30,Customer Support,Support Specialist,2024-08-17,4.3,43685,4,91.1,60,1,3.0,Yes
+EMP0531,Ananya Singh 531,Other,28,Customer Support,Team Lead,2016-01-17,10.6,60667,2,78.8,54,3,3.0,No
+EMP0532,Vivaan Rao 532,Other,40,Customer Support,Team Lead,2016-04-02,11.5,64953,3,84.3,57,2,3.0,No
+EMP0533,Aditya Das 533,Female,28,Finance,Financial Analyst,2019-01-21,7.0,58629,3,87.4,0,2,3.0,No
+EMP0534,Aarav Sharma 534,Female,39,HR,HR Analyst,2022-06-09,4.0,37610,2,98.8,39,0,4.0,Yes
+EMP0535,Arjun Malhotra 535,Other,27,Operations,Operations Executive,2020-04-20,5.3,47135,3,94.7,11,0,4.0,No
+EMP0536,Karan Bhatia 536,Male,55,Customer Support,Team Lead,2016-11-17,12.4,60746,4,95.4,29,3,2.0,No
+EMP0537,Aditya Das 537,Female,50,Marketing,SEO Analyst,2021-04-11,5.1,52289,3,86.6,55,1,5.0,No
+EMP0538,Dev Patel 538,Male,22,Marketing,SEO Analyst,2016-09-24,10.6,72493,3,90.5,29,2,3.0,No
+EMP0539,Rahul Jain 539,Other,46,Sales,Sales Executive,2025-03-02,3.1,37262,2,90.9,35,1,4.0,No
+EMP0540,Aditi Roy 540,Female,36,Marketing,Marketing Executive,2022-02-22,3.9,59285,3,97.3,4,0,3.0,No
+EMP0541,Aditya Das 541,Other,55,Sales,Account Manager,2023-10-14,2.6,44926,4,91.3,4,0,2.0,No
+EMP0542,Priya Verma 542,Male,32,IT,IT Support,2019-06-15,9.8,73489,2,100.0,6,1,3.0,No
+EMP0543,Tara Menon 543,Other,58,HR,HR Executive,2024-06-19,3.5,47224,1,95.2,9,0,3.0,No
+EMP0544,Sana Khan 544,Male,34,Marketing,Marketing Executive,2023-08-23,5.3,59482,3,94.2,50,1,5.0,No
+EMP0545,Aarav Sharma 545,Other,53,Sales,Sales Executive,2020-07-13,8.3,59838,4,92.0,3,1,5.0,No
+EMP0546,Rahul Jain 546,Female,28,Sales,Account Manager,2025-08-28,0.9,42721,1,92.8,27,0,4.0,No
+EMP0547,Aditi Roy 547,Male,34,Marketing,Content Specialist,2023-06-06,2.7,50857,2,93.3,35,0,4.0,No
+EMP0548,Kabir Mehta 548,Male,29,Finance,Finance Executive,2017-07-04,8.0,69802,4,92.6,9,1,4.0,No
+EMP0549,Aditi Roy 549,Other,47,HR,HR Analyst,2025-08-24,1.6,40509,4,83.0,38,0,4.0,No
+EMP0550,Ishaan Sethi 550,Female,45,Customer Support,Support Specialist,2019-12-26,6.3,50698,3,94.7,0,1,4.0,No
+EMP0551,Rohan Gupta 551,Male,57,Marketing,Content Specialist,2020-02-12,5.4,59506,1,78.5,30,1,2.0,No
+EMP0552,Neha Joshi 552,Female,54,Operations,Team Lead,2025-08-20,3.7,60158,4,92.3,29,1,4.0,No
+EMP0553,Aarav Sharma 553,Female,25,Operations,Team Lead,2023-09-02,4.3,55130,4,87.8,19,1,5.0,No
+EMP0554,Tara Menon 554,Other,51,Marketing,Content Specialist,2022-06-08,5.9,58051,3,87.7,51,1,3.0,Yes
+EMP0555,Tara Menon 555,Male,57,Finance,Finance Executive,2018-12-02,6.7,55809,3,100.0,10,2,4.0,No
+EMP0556,Vivaan Rao 556,Male,26,Finance,Financial Analyst,2017-06-03,10.0,67489,4,94.1,17,2,2.0,No
+EMP0557,Neha Joshi 557,Female,59,Operations,Operations Executive,2017-12-16,11.1,70544,4,95.5,42,1,,No
+EMP0558,Aditi Roy 558,Female,23,HR,HR Analyst,2019-11-05,9.5,60724,5,94.8,38,2,4.0,No
+EMP0559,Ananya Singh 559,Male,49,HR,HR Analyst,2024-02-21,3.8,61074,3,92.7,46,0,2.0,No
+EMP0560,Diya Iyer 560,Female,46,HR,Recruiter,2021-05-04,5.3,50553,4,98.3,48,1,3.0,No
+EMP0561,Priya Verma 561,Male,48,hr,HR Analyst,2016-02-18,10.4,69163,4,98.9,24,2,5.0,No
+EMP0562,Ananya Singh 562,Female,43,Sales,Business Development Executive,2025-06-20,1.7,49963,5,87.3,54,0,3.0,No
+EMP0563,Isha Kapoor 563,Female,46,Operations,Team Lead,2021-03-03,7.3,66128,4,87.3,46,1,3.0,No
+EMP0564,Meera Nair 564,Female,21,Sales,Sales Executive,2025-04-29,0.4,44233,3,89.2,33,0,4.0,No
+EMP0565,Ananya Singh 565,Male,22,HR,HR Executive,2022-12-12,2.8,42584,5,94.6,42,0,5.0,No
+EMP0566,Vivaan Rao 566,Female,29,Customer Support,Team Lead,2020-03-19,7.8,51235,5,95.1,36,1,5.0,No
+EMP0567,Aditya Das 567,Female,25,Marketing,Content Specialist,2023-03-01,4.1,60578,5,95.3,49,0,4.0,No
+EMP0568,Karan Bhatia 568,Male,38,HR,HR Executive,2024-09-18,1.0,36917,3,97.8,3,0,5.0,No
+EMP0569,Karan Bhatia 569,Other,46,Marketing,Marketing Executive,2017-12-31,10.0,72350,2,86.9,34,1,3.0,No
+EMP0570,Aarav Sharma 570,Male,23,Finance,Accountant,2016-10-25,8.9,70981,4,96.5,49,1,1.0,No
+EMP0571,Diya Iyer 571,Female,38,Operations,Process Analyst,2017-09-12,10.5,61268,5,99.9,36,3,3.0,No
+EMP0572,Sana Khan 572,Female,25,Marketing,SEO Analyst,2022-01-21,4.3,48696,3,93.6,44,0,2.0,No
+EMP0573,Rohan Gupta 573,Female,46,Operations,Process Analyst,2016-08-14,11.3,64097,5,93.1,5,2,4.0,No
+EMP0574,Ananya Singh 574,Other,33,Customer Support,Support Specialist,2017-12-24,9.7,48330,5,85.8,42,2,3.0,No
+EMP0575,Dev Patel 575,Male,52,Operations,Process Analyst,2016-12-13,12.0,77619,3,88.8,12,3,1.0,Yes
+EMP0576,Aditya Das 576,Male,25,Marketing,SEO Analyst,2024-11-21,2.7,38790,3,82.2,34,0,5.0,Yes
+EMP0577,Simran Kaur 577,Male,23,Finance,Finance Executive,2020-07-18,5.3,52189,4,86.4,42,0,5.0,No
+EMP0578,Priya Verma 578,Male,35,Operations,Team Lead,2016-10-22,8.8,69935,2,98.0,41,2,3.0,No
+EMP0579,Dev Patel 579,Male,29,Operations,Team Lead,2016-02-28,9.9,57166,2,100.0,19,3,3.0,No
+EMP0580,Rahul Jain 580,Female,28,Customer Support,Support Associate,2021-07-29,6.2,50801,4,91.4,4,1,3.0,No
+EMP0581,Kabir Mehta 581,Female,41,IT,Data Analyst,2025-05-19,3.9,38355,3,100.0,2,0,3.0,Yes
+EMP0582,Tara Menon 582,Female,44,HR,HR Analyst,2022-03-16,3.9,36745,3,84.8,37,1,2.0,No
+EMP0583,Meera Nair 583,Female,22,Customer Support,Support Associate,2025-11-11,1.5,39271,1,100.0,11,0,4.0,No
+EMP0584,Priya Verma 584,Other,29,Operations,Process Analyst,2018-04-24,7.7,65469,3,95.8,28,1,3.0,No
+EMP0585,Neha Joshi 585,Male,52,HR,HR Analyst,2022-11-11,6.4,55854,4,97.3,50,1,3.0,Yes
+EMP0586,Vivaan Rao 586,Male,44,IT,Software Developer,2025-09-03,2.8,66103,3,94.4,14,0,4.0,No
+EMP0587,Priya Verma 587,Other,30,HR,HR Executive,2023-09-07,5.1,49425,5,92.7,31,1,2.0,No
+EMP0588,Simran Kaur 588,Male,34,Finance,Financial Analyst,2020-11-15,5.5,51778,4,91.6,56,0,1.0,No
+EMP0589,Arjun Malhotra 589,Other,52,hr,HR Executive,2021-10-10,4.1,35279,5,92.5,46,0,4.0,No
+EMP0590,Neha Joshi 590,Male,35,Operations,Process Analyst,2024-09-25,1.1,33165,3,87.5,15,0,5.0,No
+EMP0591,Karan Bhatia 591,Other,52,Marketing,Content Specialist,2016-08-10,12.4,71262,2,100.0,59,2,3.0,No
+EMP0592,Karan Bhatia 592,Female,43,HR,HR Analyst,2019-01-09,7.2,59950,2,85.1,44,2,3.0,Yes
+EMP0593,Neha Joshi 593,Male,42,Marketing,Marketing Executive,2018-06-19,10.5,58302,4,97.7,50,2,4.0,No
+EMP0594,Neha Joshi 594,Male,52,Marketing,Content Specialist,2025-09-01,3.7,41352,4,91.9,53,0,3.0,No
+EMP0595,Diya Iyer 595,Other,58,Finance,Financial Analyst,2018-06-29,10.5,74606,4,88.2,9,3,3.0,Yes
+EMP0596,Simran Kaur 596,Male,23,Customer Support,Team Lead,2020-10-09,6.8,47569,3,110.0,51,2,3.0,No
+EMP0597,Isha Kapoor 597,Other,47,Operations,Team Lead,2018-06-11,7.5,51744,3,94.6,41,2,1.0,No
+EMP0598,Karan Bhatia 598,Other,58,Marketing,Content Specialist,2016-04-09,13.1,60567,3,95.2,8,2,3.0,No
+EMP0599,Tara Menon 599,Other,25,Operations,Operations Executive,2020-04-25,8.7,58619,3,95.8,2,1,,No
+EMP0600,Sana Khan 600,Female,26,Sales,Sales Executive,2022-12-16,6.0,57652,4,99.8,3,1,5.0,No
+EMP0013,Ishaan Sethi 13,Male,40,Customer Support,Team Lead,2025-06-09,2.5,33310,4,93.6,9,0,4.0,No
+EMP0088,Rahul Jain 88,Female,42,Marketing,SEO Analyst,2022-12-27,5.2,53942,4,97.1,54,1,4.0,No
+EMP0165,Ishaan Sethi 165,Male,54,Marketing,Content Specialist,2019-11-12,6.1,58631,4,96.1,35,1,4.0,No
+EMP0300,Simran Kaur 300,Female,36,Customer Support,Team Lead,2023-01-27,6.3,43350,4,94.9,1,1,4.0,No
+EMP0451,Dev Patel 451,Female,38,Marketing,Content Specialist,2022-02-24,5.0,54088,5,91.0,44,1,4.0,No

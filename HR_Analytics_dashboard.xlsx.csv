@@ -1,0 +1,20 @@
+Department,Count of Employee_ID,,Department,Sum of Salary,,Performance Rating,Count of Employee_ID,,Count of Employee_ID,Attrition_status,,
+Customer Support,87,,Customer Support,4075497,,1,23,,Department,No,Yes,Grand Total
+Finance,80,,Finance,4763727.5,,2,78,,Customer Support,73,14,87
+HR,71,,HR,3579073,,3,222,,Finance,66,14,80
+IT,74,,IT,5194272,,4,203,,HR,62,9,71
+Marketing,103,,Marketing,5876894,,5,74,,IT,63,11,74
+Operations,94,,Operations,5083161,,Grand Total,600,,Marketing,89,14,103
+Sales,91,,Sales,5162883,,,,,Operations,84,10,94
+Grand Total,600,,Grand Total,33735507.5,,,,,Sales,84,7,91
+,,,,,,,,,Grand Total,521,79,600
+,,,,,,,,,,,,
+Department,Average of Attendance_Percentage,,Department,Average of Satisfaction_Score,,Performance_rating,Sum of Training_Hours,,,,,
+Customer Support,92.9954023,,Customer Support,3.390804598,,1,783,,,,,
+Finance,93.34875,,Finance,3.35,,2,2403,,,,,
+HR,93.23943662,,HR,3.521126761,,3,6742,,,,,
+IT,93.30405405,,IT,3.594594595,,4,6160,,,,,
+Marketing,92.73786408,,Marketing,3.553398058,,5,2203,,,,,
+Operations,93.74680851,,Operations,3.308510638,,Grand Total,18291,,,,,
+Sales,91.98461538,,Sales,3.483516484,,,,,,,,
+Grand Total,93.02966667,,Grand Total,3.455,,,,,,,,
